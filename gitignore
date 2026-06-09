@@ -1,0 +1,18 @@
+# Entorn virtual
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Fitxers d'àudio temporals
+*.wav
+
+# Sistema
+.DS_Store
+.env
+
+# VSCode
+.vscode/
