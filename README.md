@@ -1,4 +1,4 @@
-# 🎸 Afinador de Guitarra i Baix
+#  Afinador de Guitarra i Baix
 
 Afinador cromàtic en temps real per a guitarra i baix elèctric, implementat en Python. Captura àudio del micròfon, detecta la freqüència fonamental mitjançant l'algorisme **HPS (Harmonic Product Spectrum)** amb interpolació parabòlica, i indica per terminal si cal pujar o baixar l'afinació.
 
